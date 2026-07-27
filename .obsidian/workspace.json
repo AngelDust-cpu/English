@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Vocabulary/New Words.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -39,12 +39,14 @@
             "id": "7d06d95ec7b35e1c",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "MUCLecture_2022_5217521.pdf"
+                "file": "Grammar/Когда нужны вспомогательные глаголы в разных временах.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "MUCLecture_2022_5217521"
+              "icon": "lucide-file",
+              "title": "Когда нужны вспомогательные глаголы в разных временах"
             }
           }
         ],
@@ -210,10 +212,11 @@
   },
   "active": "7d06d95ec7b35e1c",
   "lastOpenFiles": [
+    "Grammar/Когда нужны вспомогательные глаголы в разных временах.md",
+    "MUCLecture_2022_5217521.pdf",
     "Vocabulary/New Words.md",
     "Grammar/Tenses/Present continuous (I am doing).md",
     "Vocabulary/go with.md",
-    "MUCLecture_2022_5217521.pdf",
     "Grammar/Tenses/Tenses.md",
     "Pasted image 20260726180323.png",
     "Grammar/Tenses.md",
